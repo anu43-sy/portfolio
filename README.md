@@ -2,6 +2,11 @@
 
 A responsive personal portfolio website built to showcase my full-stack and frontend web development projects, technical skills, and resume.
 
+## Live Demo
+ https://anu43-sy.github.io/portfolio/
+ 
+
+
 ## Features
 - **Responsive Design:** Clean, mobile-friendly layout with a custom hamburger menu for smaller screens.
 - **Dark / Light Mode:** Built-in theme toggle for smooth visual switching.
@@ -16,5 +21,3 @@ A responsive personal portfolio website built to showcase my full-stack and fron
 - AOS (Animate On Scroll)
 - Devicon CDN
 
-## Live Demo
-[https://anu43-sy.github.io/portfolio/](https://anu43-sy.github.io/portfolio/)
